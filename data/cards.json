@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-10T10:50:32.333Z",
-  "count": 1263,
+  "generatedAt": "2026-12-08T13:59:36.756Z",
+  "count": 1266,
   "categories": {
     "az3": "Pubblicità e Aziende",
     "994a3300": "Turismo e Paesaggi",
@@ -174,20 +174,6 @@
       "trivia": null
     },
     {
-      "id": "c6d1ccdc",
-      "num": 569,
-      "title": "40 ESPAGNOLES",
-      "cover": "c6d1ccdc.Immagine.185526.jpg",
-      "deck": null,
-      "continent": "Europa",
-      "country": "Spagna",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "BARAJA",
-      "usState": "",
-      "trivia": null
-    },
-    {
       "id": "be50aadb",
       "num": 679,
       "title": "61a BRIGATA AEREA",
@@ -198,6 +184,20 @@
       "categoryCode": "b6152b31",
       "category": "Arte e Cultura",
       "type": "MODIANO RAMINO",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "47b223d1",
+      "num": 1267,
+      "title": "89.24.24 PAGINE GIALLE",
+      "cover": "47b223d1.Copertina.212831.jpg",
+      "deck": "47b223d1.Mazzo.212831.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "az3",
+      "category": "Pubblicità e Aziende",
+      "type": "POKER GIALLE E ROSSE",
       "usState": "",
       "trivia": null
     },
@@ -282,20 +282,6 @@
       "categoryCode": "az3",
       "category": "Pubblicità e Aziende",
       "type": "POKER",
-      "usState": "",
-      "trivia": null
-    },
-    {
-      "id": "5afcbf18",
-      "num": 732,
-      "title": "ADDOBBI",
-      "cover": "5afcbf18.Immagine.175559.jpg",
-      "deck": null,
-      "continent": "Europa",
-      "country": "Ungheria",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "BELOTE",
       "usState": "",
       "trivia": null
     },
@@ -3243,6 +3229,20 @@
       "trivia": null
     },
     {
+      "id": "cb3710ef",
+      "num": 1268,
+      "title": "CERES",
+      "cover": "cb3710ef.Copertina.214227.jpg",
+      "deck": "cb3710ef.Mazzo.214227.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "a9b11345",
+      "category": "Bevande e Alcolici",
+      "type": "POKER GIALLE E BLU",
+      "usState": "",
+      "trivia": null
+    },
+    {
       "id": "cf42f7d7",
       "num": 1211,
       "title": "CEREX",
@@ -3949,6 +3949,20 @@
       "category": "Stati USA",
       "type": "POKER",
       "usState": "Connecticut",
+      "trivia": null
+    },
+    {
+      "id": "5afcbf18",
+      "num": 732,
+      "title": "COOP BRACCIANTI RIMINESI",
+      "cover": "5afcbf18.Copertina.105930.jpg",
+      "deck": "5afcbf18.Mazzo.105930.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "b6152b31",
+      "category": "Arte e Cultura",
+      "type": "RAMINO",
+      "usState": "",
       "trivia": null
     },
     {
@@ -6959,20 +6973,6 @@
       "trivia": null
     },
     {
-      "id": "f5dccb92",
-      "num": 835,
-      "title": "HACHAZO",
-      "cover": "f5dccb92.Immagine.182051.jpg",
-      "deck": "f5dccb92.Mazzo.211242.jpg",
-      "continent": "Americhe",
-      "country": "Argentina",
-      "categoryCode": "994a3300",
-      "category": "Turismo e Paesaggi",
-      "type": "POKER",
-      "usState": "",
-      "trivia": null
-    },
-    {
       "id": "5aade0c8",
       "num": 912,
       "title": "HALIFAX",
@@ -7502,6 +7502,20 @@
       "category": "Stati USA",
       "type": "POKER",
       "usState": "Idaho",
+      "trivia": null
+    },
+    {
+      "id": "f5dccb92",
+      "num": 835,
+      "title": "IGNAZIO MESSINA & C",
+      "cover": "f5dccb92.Copertina.211638.jpg",
+      "deck": "f5dccb92.Mazzo.211637.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "7fd4fd31",
+      "category": "Aviazione e Trasporti",
+      "type": "POKER",
+      "usState": "",
       "trivia": null
     },
     {
@@ -8100,6 +8114,20 @@
       "categoryCode": "994a3300",
       "category": "Turismo e Paesaggi",
       "type": "POKER",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "7127b4e3",
+      "num": 1269,
+      "title": "JUNIOR DENTAL",
+      "cover": "7127b4e3.Copertina.214612.jpg",
+      "deck": "7127b4e3.Mazzo.214612.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "az3",
+      "category": "Pubblicità e Aziende",
+      "type": "Poker Rosse e blu",
       "usState": "",
       "trivia": null
     },
@@ -13910,6 +13938,20 @@
       "trivia": null
     },
     {
+      "id": "c6d1ccdc",
+      "num": 569,
+      "title": "PUMA",
+      "cover": "c6d1ccdc.Copertina.105559.jpg",
+      "deck": "c6d1ccdc.Mazzo.105559.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "az3",
+      "category": "Pubblicità e Aziende",
+      "type": "Poker",
+      "usState": "",
+      "trivia": null
+    },
+    {
       "id": "5b8c231f",
       "num": 1223,
       "title": "PUNTO SNAI",
@@ -14816,6 +14858,20 @@
       "categoryCode": "az3",
       "category": "Pubblicità e Aziende",
       "type": "RAMINO MODIANO",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "9c323584",
+      "num": 1225,
+      "title": "SCHNEIDER",
+      "cover": "9c323584.Copertina.104933.jpg",
+      "deck": null,
+      "continent": "Europa",
+      "country": "Germania",
+      "categoryCode": "az3",
+      "category": "Pubblicità e Aziende",
+      "type": "",
       "usState": "",
       "trivia": null
     },
@@ -16616,20 +16672,6 @@
       "categoryCode": "b6152b31",
       "category": "Arte e Cultura",
       "type": "RAMINO",
-      "usState": "",
-      "trivia": null
-    },
-    {
-      "id": "9c323584",
-      "num": 1225,
-      "title": "TREVISANE",
-      "cover": "9c323584.Immagine.171740.jpg",
-      "deck": null,
-      "continent": "Europa",
-      "country": "Italia",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "ANNIVERSARIO 95 DAL NEGRO",
       "usState": "",
       "trivia": null
     },
