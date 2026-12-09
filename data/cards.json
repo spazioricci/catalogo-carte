@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:59:36.756Z",
+  "generatedAt": "2026-12-09T16:01:39.568Z",
   "count": 1266,
   "categories": {
     "az3": "Pubblicità e Aziende",
@@ -1331,20 +1331,6 @@
       "trivia": null
     },
     {
-      "id": "3db3cf30",
-      "num": 566,
-      "title": "AZAHAR",
-      "cover": "3db3cf30.Immagine.185725.jpg",
-      "deck": null,
-      "continent": "Europa",
-      "country": "Spagna",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "BARAJA",
-      "usState": "",
-      "trivia": null
-    },
-    {
       "id": "b2427ae8",
       "num": 563,
       "title": "AZZURRO IP",
@@ -1653,20 +1639,6 @@
       "trivia": null
     },
     {
-      "id": "3b7393b6",
-      "num": 35,
-      "title": "BARALHO",
-      "cover": "3b7393b6.Immagine.182052.jpg",
-      "deck": null,
-      "continent": "Americhe",
-      "country": "Argentina",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "BARAJA",
-      "usState": "",
-      "trivia": null
-    },
-    {
       "id": "3b2064eb",
       "num": 768,
       "title": "BARALHOS PINGUIN",
@@ -1826,6 +1798,20 @@
       "categoryCode": "az3",
       "category": "Pubblicità e Aziende",
       "type": "POKER MODIANO ROSSE E BLU",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "e4c16cce",
+      "num": 319,
+      "title": "BCC TERRA DI LAVORO",
+      "cover": "e4c16cce.Copertina.153530.jpg",
+      "deck": "e4c16cce.Mazzo.153530.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "4ef8cdb4",
+      "category": "Carte Tradizionali (Naipes)",
+      "type": "POKER",
       "usState": "",
       "trivia": null
     },
@@ -2982,20 +2968,6 @@
       "categoryCode": "a9b11345",
       "category": "Bevande e Alcolici",
       "type": "BELOTE",
-      "usState": "",
-      "trivia": null
-    },
-    {
-      "id": "9cdf8d0d",
-      "num": 37,
-      "title": "CASINO",
-      "cover": "9cdf8d0d.Immagine.182401.jpg",
-      "deck": null,
-      "continent": "Americhe",
-      "country": "Argentina",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "BARAJA",
       "usState": "",
       "trivia": null
     },
@@ -8608,6 +8580,20 @@
       "trivia": null
     },
     {
+      "id": "9cdf8d0d",
+      "num": 37,
+      "title": "LA CARTA DELLA SALUTE",
+      "cover": "9cdf8d0d.Copertina.141753.jpg",
+      "deck": "9cdf8d0d.Mazzo.141753.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "b6152b31",
+      "category": "Arte e Cultura",
+      "type": "RAMINO",
+      "usState": "",
+      "trivia": null
+    },
+    {
       "id": "c337cbb5",
       "num": 689,
       "title": "LA FOLLE JORNEE",
@@ -11550,6 +11536,20 @@
       "trivia": null
     },
     {
+      "id": "3b7393b6",
+      "num": 35,
+      "title": "MULINO BIANCO",
+      "cover": "3b7393b6.Copertina.141534.jpg",
+      "deck": "3b7393b6.Mazzo.141534.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "az3",
+      "category": "Pubblicità e Aziende",
+      "type": "Ramino",
+      "usState": "",
+      "trivia": null
+    },
+    {
       "id": "ec6dbcd4",
       "num": 776,
       "title": "MUNCHEN 1860",
@@ -11737,20 +11737,6 @@
       "categoryCode": "994a3300",
       "category": "Turismo e Paesaggi",
       "type": "NAIPES",
-      "usState": "",
-      "trivia": null
-    },
-    {
-      "id": "8b69d1fa",
-      "num": 321,
-      "title": "NAIPES BARCELLONA",
-      "cover": "8b69d1fa.Immagine.190449.jpg",
-      "deck": null,
-      "continent": "Europa",
-      "country": "Spagna",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "BARAJA",
       "usState": "",
       "trivia": null
     },
@@ -13560,6 +13546,20 @@
       "trivia": null
     },
     {
+      "id": "8b69d1fa",
+      "num": 321,
+      "title": "PLAYGIRLS",
+      "cover": "8b69d1fa.Copertina.151105.jpg",
+      "deck": "8b69d1fa.Mazzo.151105.jpg",
+      "continent": "Europa",
+      "country": "Austria",
+      "categoryCode": "4ef8cdb4",
+      "category": "Carte Tradizionali (Naipes)",
+      "type": "POKER PIATNIK",
+      "usState": "",
+      "trivia": null
+    },
+    {
       "id": "333e3a8b",
       "num": 1226,
       "title": "POKER  95° ANNIVERSARIO",
@@ -13598,6 +13598,20 @@
       "categoryCode": "7496aab6",
       "category": "Sport",
       "type": "RAMINO MODIANO",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "3db3cf30",
+      "num": 566,
+      "title": "POKER OVALE",
+      "cover": "3db3cf30.Copertina.153247.jpg",
+      "deck": null,
+      "continent": "Europa",
+      "country": "Regno Unito",
+      "categoryCode": "b6152b31",
+      "category": "Arte e Cultura",
+      "type": "POKER",
       "usState": "",
       "trivia": null
     },
@@ -16616,20 +16630,6 @@
       "categoryCode": "7496aab6",
       "category": "Sport",
       "type": "POKER DUCALE",
-      "usState": "",
-      "trivia": null
-    },
-    {
-      "id": "e4c16cce",
-      "num": 319,
-      "title": "TRADICION ROYAL",
-      "cover": "e4c16cce.Immagine.185822.jpg",
-      "deck": null,
-      "continent": "Europa",
-      "country": "Spagna",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "BARAJA",
       "usState": "",
       "trivia": null
     },
