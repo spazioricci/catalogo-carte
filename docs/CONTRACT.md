@@ -57,6 +57,10 @@ Le stringhe che contengono HTML (`&rarr;`, `<em>`) si rendono con `{{{t.chiave}}
 - `continents`: array di `{ name, count, slug }` (slug = nome minuscolo senza accenti/spazi)
 - `categories`: array di `{ code, name, count }` (ordinato per count desc)
 - `featured`: array di card “in evidenza” (quelle con curiosità), ogni elemento con i campi CARD sotto.
+- `wrap`: riassunto animato dell'anno, da `data/wrap-2026.json` (`null` se il file manca → sezione nascosta):
+  `{ year, count, countries, categories, months:[{label,n,h,best,i}], bestMonth, bestMonthCount,
+  topCountry:{name,n}, moreCountries, topCategory, moreCategories, fan:[card], cards:[{id,num,title,country,cover,date}] }`.
+  Animazione in `assets/js/wrap.js`.
 
 ### templates/catalogo.html (→ dist/catalogo/ e dist/en/catalogo/)
 Guscio statico. La griglia, i filtri (Continente/Nazione/Categoria/Tipo), la ricerca e

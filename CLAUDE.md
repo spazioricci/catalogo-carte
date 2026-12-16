@@ -21,6 +21,8 @@ data/
   source.csv        # export CSV del foglio (SORGENTE PRIVATA, non servita)
   cards.json        # dataset pubblico normalizzato (generato) — servito al client
   categories.json   # mapping codice categoria -> nome (editabile a mano)
+  wrap-2026.json    # mazzi entrati nel 2026 (id + data) per il "Wrap 2026" in home; editabile a mano,
+                    #   va aggiornato a mano (non lo rigenera la CI). Se manca, la sezione sparisce
   _drive_manifest.json # mappa nome file -> ID Drive (generata da fetch-drive.mjs)
 scripts/
   fetch-sheet.mjs   # foglio Google -> data/source.csv (export CSV pubblico, no credenziali)

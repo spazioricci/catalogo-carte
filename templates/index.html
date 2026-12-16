@@ -67,6 +67,116 @@
     </div>
   </section>
 
+  <!-- ===== Wrap dell'anno =====
+    wrap: { year, count, countries, categories, months:[{label,n,h,best,i}],
+            bestMonth, bestMonthCount, topCountry:{name,n}, moreCountries:[{name,n}],
+            topCategory, moreCategories, fan:[card], cards:[{id,num,title,country,cover,date}] }
+    Assente (sezione nascosta) se manca data/wrap-2026.json. Animazione: assets/js/wrap.js -->
+  {{#wrap}}
+  <section class="section w26-section" aria-labelledby="w26-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">{{t.wrapEyebrow}}</p>
+          <h2 id="w26-title">{{t.wrapTitle}} {{year}}</h2>
+        </div>
+      </div>
+
+      <div class="w26" tabindex="0" role="region" aria-roledescription="{{t.wrapRoleDesc}}"
+           aria-label="{{t.wrapRegion}}" data-l-pause="{{t.wrapPause}}" data-l-play="{{t.wrapPlay}}"
+           data-l-sound-on="{{t.wrapSoundOn}}" data-l-sound-off="{{t.wrapSoundOff}}"
+           data-audio="{{base}}assets/audio/the-entertainer.mp3">
+        <div class="w26-progress" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+        <div class="w26-stage">
+          <!-- 1. Copertina -->
+          <div class="w26-slide w26-intro is-active">
+            <div class="w26-text">
+              <p class="w26-kicker rise">{{siteTitle}}</p>
+              <p class="w26-wordmark rise" style="--d:1">Wrap <span>{{year}}</span></p>
+              <p class="w26-lead rise" style="--d:2">{{t.wrapIntroLead}}</p>
+            </div>
+            <div class="w26-fan" aria-hidden="true">
+              {{#fan}}<img src="{{base}}assets/img/thumb/{{cover}}" alt="" loading="lazy" decoding="async">{{/fan}}
+            </div>
+          </div>
+
+          <!-- 2. Quanti -->
+          <div class="w26-slide">
+            <div class="w26-text w26-center">
+              <p class="w26-kicker rise">{{t.wrapCountKicker}}</p>
+              <p class="w26-big rise" style="--d:1"><span data-count="{{count}}">{{count}}</span></p>
+              <p class="w26-unit rise" style="--d:2">{{t.wrapCountUnit}}</p>
+              <p class="w26-foot rise" style="--d:3">{{t.wrapFrom}} <b>{{countries}}</b> {{t.wrapCountriesUnit}} &middot; <b>{{categories}}</b> {{t.wrapCategoriesUnit}}</p>
+            </div>
+          </div>
+
+          <!-- 3. Mese per mese -->
+          <div class="w26-slide">
+            <div class="w26-text w26-center">
+              <p class="w26-kicker rise">{{t.wrapMonthsKicker}}</p>
+              <ol class="w26-bars rise" style="--d:1">
+                {{#months}}<li class="{{#best}}is-best{{/best}}" style="--h:{{h}}%;--i:{{i}}"><span class="v">{{#n}}{{n}}{{/n}}</span><i></i><span class="m">{{label}}</span></li>{{/months}}
+              </ol>
+              <p class="w26-foot rise" style="--d:2">{{t.wrapBestMonth}} <b>{{bestMonth}}</b>{{t.wrapWith}} {{bestMonthCount}} {{t.wrapDecks}}.</p>
+            </div>
+          </div>
+
+          <!-- 4. Nazione -->
+          <div class="w26-slide">
+            <div class="w26-text w26-center">
+              <p class="w26-kicker rise">{{t.wrapCountryKicker}}</p>
+              {{#topCountry}}
+              <p class="w26-name rise" style="--d:1">{{name}}</p>
+              <p class="w26-unit rise" style="--d:2"><span data-count="{{n}}">{{n}}</span> {{t.wrapDecks}}</p>
+              {{/topCountry}}
+              <p class="w26-foot rise" style="--d:3">{{t.wrapThen}} {{#moreCountries}}<span class="w26-pill">{{name}} <b>{{n}}</b></span>{{/moreCountries}}</p>
+            </div>
+          </div>
+
+          <!-- 5. Categoria -->
+          <div class="w26-slide">
+            <div class="w26-text w26-center">
+              <p class="w26-kicker rise">{{t.wrapCategoryKicker}}</p>
+              {{#topCategory}}
+              <p class="w26-name rise" style="--d:1">{{name}}</p>
+              <p class="w26-unit rise" style="--d:2"><span data-count="{{n}}">{{n}}</span> {{t.wrapDecks}}</p>
+              {{/topCategory}}
+              <p class="w26-foot rise" style="--d:3">{{t.wrapThen}} {{#moreCategories}}<span class="w26-pill">{{name}} <b>{{n}}</b></span>{{/moreCategories}}</p>
+            </div>
+          </div>
+
+          <!-- 6. Sfilata: wrap.js distribuisce le carte una alla volta -->
+          <div class="w26-slide w26-parade">
+            <div class="w26-text">
+              <p class="w26-kicker rise">{{t.wrapParadeKicker}}</p>
+              <p class="w26-cap rise" style="--d:1" aria-live="polite"><b class="w26-cap-title"></b><span class="w26-cap-meta"></span></p>
+              <p class="w26-hint rise" style="--d:2">{{t.wrapParadeHint}}</p>
+              <button class="w26-restart rise" style="--d:3" type="button">&#8634; {{t.wrapRestart}}</button>
+            </div>
+            <div class="w26-pile">
+              {{#cards}}<a class="w26-card" href="{{home}}mazzo/{{id}}/" aria-label="{{title}}"
+                 data-src="{{base}}assets/img/thumb/{{cover}}" data-title="{{title}}"
+                 data-meta="#{{num}} · {{country}} · {{t.wrapAdded}} {{date}}"></a>{{/cards}}
+            </div>
+          </div>
+        </div>
+
+        <div class="w26-controls">
+          <!-- musica: parte muta, il file si scarica solo al primo clic (licenza: assets/audio/LICENZA.md) -->
+          <button class="w26-sound" type="button" aria-label="{{t.wrapSoundOn}}" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" stroke="none"/><path class="i-on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="i-off" d="M16 9l6 6M22 9l-6 6"/></svg>
+          </button>
+          <button class="w26-prev" type="button" aria-label="{{t.wrapPrev}}">&#8592;</button>
+          <button class="w26-pause" type="button" aria-label="{{t.wrapPause}}" aria-pressed="false"><span class="i-pause">&#10073;&#10073;</span><span class="i-play">&#9654;</span></button>
+          <button class="w26-next" type="button" aria-label="{{t.wrapNext}}">&#8594;</button>
+        </div>
+      </div>
+      <p class="w26-credit">{{t.wrapMusicCredit}}</p>
+    </div>
+  </section>
+  {{/wrap}}
+
   <!-- ===== In evidenza ===== -->
   <section class="section">
     <div class="wrap">
@@ -152,3 +262,4 @@
 </footer>
 
 <script src="{{base}}assets/js/theme.js"></script>
+{{#wrap}}<script src="{{base}}assets/js/wrap.js"></script>{{/wrap}}

@@ -216,6 +216,69 @@ function enrichCard(card, p, common, prev, next) {
   };
 }
 
+// "Wrap" dell'anno in home: mazzi entrati nel catalogo in quell'anno (data/wrap-2026.json,
+// elenco di { id, date }). Se il file manca, la sezione non compare. I numeri si ricavano
+// dalle card della lingua, così nazioni e categorie escono già tradotte.
+function makeWrap(src, cards, locale) {
+  if (!src) return null;
+  const byId = new Map(cards.map((c) => [c.id, c]));
+  const items = src.cards
+    .map((w) => ({ date: w.date, c: byId.get(w.id) }))
+    .filter((x) => x.c) // un mazzo poi tolto dal foglio sparisce anche dal wrap
+    .sort((a, b) => a.date.localeCompare(b.date) || a.c.num - b.c.num);
+  if (!items.length) return null;
+
+  const fmt = (opts) => new Intl.DateTimeFormat(locale, { ...opts, timeZone: "UTC" });
+  const fmtDay = fmt({ day: "numeric", month: "long" });
+  const fmtShort = fmt({ month: "short" });
+  const fmtLong = fmt({ month: "long" });
+  const monthDate = (i) => new Date(Date.UTC(src.year, i, 1));
+
+  const months = Array.from({ length: 12 }, (_, i) => ({ i, n: 0 }));
+  for (const { date } of items) months[Number(date.slice(5, 7)) - 1].n++;
+  const max = Math.max(...months.map((m) => m.n));
+  const best = months.reduce((a, b) => (b.n > a.n ? b : a));
+
+  // Classifica per un campo: [{ name, n }] ordinata per numero, poi per nome.
+  const rank = (key) => {
+    const m = new Map();
+    for (const { c } of items) if (c[key]) m.set(c[key], (m.get(c[key]) || 0) + 1);
+    return [...m].map(([name, n]) => ({ name, n }))
+      .sort((a, b) => b.n - a.n || a.name.localeCompare(b.name, locale));
+  };
+  const countries = rank("country");
+  const categories = rank("category");
+
+  const all = items.map(({ date, c }) => ({
+    id: c.id, num: c.num, title: c.title, country: c.country, cover: c.cover,
+    date: fmtDay.format(new Date(`${date}T00:00:00Z`)),
+  }));
+  // Ventaglio della prima slide: 5 copertine distribuite lungo l'anno.
+  const fan = [0, 1, 2, 3, 4].map((k) => all[Math.round((k * (all.length - 1)) / 4)]);
+
+  return {
+    year: src.year,
+    count: all.length,
+    countries: countries.length,
+    categories: categories.length,
+    months: months.map((m) => ({
+      label: fmtShort.format(monthDate(m.i)).replace(".", ""),
+      n: m.n,
+      h: max ? Math.round((m.n / max) * 100) : 0,
+      best: m === best,
+      i: m.i,
+    })),
+    bestMonth: fmtLong.format(monthDate(best.i)),
+    bestMonthCount: best.n,
+    topCountry: countries[0],
+    moreCountries: countries.slice(1, 3),
+    topCategory: categories[0],
+    moreCategories: categories.slice(1, 3),
+    fan,
+    cards: all,
+  };
+}
+
 // ---------------------------------------------------------------------------
 // Build
 // ---------------------------------------------------------------------------
@@ -237,6 +300,8 @@ export function build({ tplDir, distDir, dataFile, assetsDir } = {}) {
 
   const source = JSON.parse(readFileSync(dataFile, "utf-8"));
   const year = String(new Date().getFullYear());
+  const wrapFile = join(dirname(dataFile), "wrap-2026.json");
+  const wrapSrc = existsSync(wrapFile) ? JSON.parse(readFileSync(wrapFile, "utf-8")) : null;
 
   const tplIndex = readFileSync(join(tplDir, "index.html"), "utf-8");
   const tplCat = readFileSync(join(tplDir, "catalogo.html"), "utf-8");
@@ -290,6 +355,7 @@ export function build({ tplDir, distDir, dataFile, assetsDir } = {}) {
       continents,
       categories,
       featured,
+      wrap: makeWrap(wrapSrc, cards, t.locale),
     };
     writePage(outDir, "index.html",
       wrapPage(render(tplIndex, homeCtx), { title: t.siteTitle, ...pHome }));
