@@ -182,7 +182,7 @@ export const UI = {
     wrapThen: "Poi",
     wrapParadeKicker: "La sfilata dei nuovi arrivi",
     wrapParadeHint: "Tocca la carta per aprire la scheda.",
-    wrapAdded: "entrato il",
+    wrapAdded: "catalogato il",
     wrapPrev: "Schermata precedente",
     wrapNext: "Schermata successiva",
     wrapPause: "Metti in pausa",
