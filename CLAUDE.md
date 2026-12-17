@@ -21,12 +21,14 @@ data/
   source.csv        # export CSV del foglio (SORGENTE PRIVATA, non servita)
   cards.json        # dataset pubblico normalizzato (generato) — servito al client
   categories.json   # mapping codice categoria -> nome (editabile a mano)
-  wrap-2026.json    # mazzi entrati nel 2026 (id + data) per il "Wrap 2026" in home; editabile a mano,
-                    #   va aggiornato a mano (non lo rigenera la CI). Se manca, la sezione sparisce
+  wrap-2026.json    # mazzi entrati nel 2026 (id + data) per il "Wrap 2026" in home; editabile a mano.
+                    #   La CI aggiunge i mazzi nuovi fino al 31/12 (update-wrap.mjs); la sezione resta
+                    #   in home fino a `until` (6/1/2027). Se il file manca, la sezione sparisce
   _drive_manifest.json # mappa nome file -> ID Drive (generata da fetch-drive.mjs)
 scripts/
   fetch-sheet.mjs   # foglio Google -> data/source.csv (export CSV pubblico, no credenziali)
   sync-data.mjs     # source.csv (+ categories.json) -> data/cards.json
+  update-wrap.mjs   # aggiunge a data/wrap-2026.json i mazzi nuovi (solo nel 2026)
   fetch-drive.mjs   # elenca la cartella Drive -> _drive_manifest.json; scarica le immagini
                     #   MANCANTI in data/_images_src (delta, non tutte)
   fetch-images.mjs  # data/_images_src -> assets/img/full + thumb con sharp (idempotente)

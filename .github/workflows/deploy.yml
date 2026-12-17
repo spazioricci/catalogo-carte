@@ -40,6 +40,10 @@ jobs:
       - name: Rigenera cards.json
         run: npm run sync
 
+      # Aggiunge al Wrap 2026 i mazzi nuovi; dal 2027 non fa più nulla.
+      - name: Aggiorna il Wrap dell'anno
+        run: npm run wrap
+
       - name: Scarica le immagini nuove da Drive
         run: node scripts/fetch-drive.mjs
 
@@ -57,7 +61,7 @@ jobs:
             git restore data/cards.json
           fi
 
-          git add data/cards.json data/_drive_manifest.json assets/img
+          git add data/cards.json data/_drive_manifest.json data/wrap-2026.json assets/img
           if git diff --cached --quiet; then
             echo "Nessuna novità nel catalogo."
           else

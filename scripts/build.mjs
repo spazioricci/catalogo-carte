@@ -7,6 +7,7 @@ import {
 import { fileURLToPath } from "node:url";
 import { dirname, join, relative } from "node:path";
 import { LANGS, langDir, UI, translateDataset, tCountry, tContinent } from "./i18n.mjs";
+import { todayRome } from "./update-wrap.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -219,8 +220,9 @@ function enrichCard(card, p, common, prev, next) {
 // "Wrap" dell'anno in home: mazzi entrati nel catalogo in quell'anno (data/wrap-2026.json,
 // elenco di { id, date }). Se il file manca, la sezione non compare. I numeri si ricavano
 // dalle card della lingua, così nazioni e categorie escono già tradotte.
+// Dopo `until` (ultimo giorno visibile, ora italiana) la sezione sparisce alla build notturna.
 function makeWrap(src, cards, locale) {
-  if (!src) return null;
+  if (!src || (src.until && todayRome() > src.until)) return null;
   const byId = new Map(cards.map((c) => [c.id, c]));
   const items = src.cards
     .map((w) => ({ date: w.date, c: byId.get(w.id) }))
