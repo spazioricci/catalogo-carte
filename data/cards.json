@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:45:25.251Z",
+  "generatedAt": "2026-12-18T09:14:23.995Z",
   "count": 1266,
   "categories": {
     "az3": "Pubblicità e Aziende",
@@ -851,20 +851,6 @@
       "categoryCode": "az7",
       "category": "Monumenti e Architettura",
       "type": "RAMINO FOURNIER",
-      "usState": "",
-      "trivia": null
-    },
-    {
-      "id": "24210008",
-      "num": 328,
-      "title": "ANDALUCIA",
-      "cover": "24210008.Immagine.185640.jpg",
-      "deck": null,
-      "continent": "Europa",
-      "country": "Spagna",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "BARAJA",
       "usState": "",
       "trivia": null
     },
@@ -1809,8 +1795,8 @@
       "deck": "e4c16cce.Mazzo.153530.jpg",
       "continent": "Europa",
       "country": "Italia",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
+      "categoryCode": "az3",
+      "category": "Pubblicità e Aziende",
       "type": "POKER",
       "usState": "",
       "trivia": null
@@ -2100,6 +2086,20 @@
       "country": "Belgio",
       "categoryCode": "1227f527",
       "category": "Fumetti e Cartoon",
+      "type": "POKER",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "5ca1a2f5",
+      "num": 323,
+      "title": "BOCUM CALCIO",
+      "cover": "5ca1a2f5.Copertina.190019.jpg",
+      "deck": null,
+      "continent": "Europa",
+      "country": "Germania",
+      "categoryCode": "7496aab6",
+      "category": "Sport",
       "type": "POKER",
       "usState": "",
       "trivia": null
@@ -6442,20 +6442,6 @@
       "trivia": null
     },
     {
-      "id": "41c4978c",
-      "num": 326,
-      "title": "GOTICA",
-      "cover": "41c4978c.Immagine.190303.jpg",
-      "deck": null,
-      "continent": "Europa",
-      "country": "Spagna",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "BARAJA",
-      "usState": "",
-      "trivia": null
-    },
-    {
       "id": "5b8c0b03",
       "num": 1099,
       "title": "GRAN CANARIA",
@@ -7955,6 +7941,20 @@
       "trivia": null
     },
     {
+      "id": "1b35eb14",
+      "num": 375,
+      "title": "JAMESON",
+      "cover": "1b35eb14.Copertina.185840.jpg",
+      "deck": "1b35eb14.Mazzo.185841.jpg",
+      "continent": "Europa",
+      "country": "Regno Unito",
+      "categoryCode": "a9b11345",
+      "category": "Bevande e Alcolici",
+      "type": "POKER",
+      "usState": "",
+      "trivia": null
+    },
+    {
       "id": "18238a01",
       "num": 1020,
       "title": "JASPER",
@@ -9126,6 +9126,20 @@
       "categoryCode": "38dbcf94",
       "category": "Storia e Personaggi",
       "type": "POKER DUSSERRE",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "0ad270cf",
+      "num": 906,
+      "title": "LE KARTE DI DIABOLIK",
+      "cover": "0ad270cf.Copertina.190157.jpg",
+      "deck": "0ad270cf.Mazzo.190157.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "1227f527",
+      "category": "Fumetti e Cartoon",
+      "type": "RAMINO",
       "usState": "",
       "trivia": null
     },
@@ -12002,20 +12016,6 @@
       "trivia": null
     },
     {
-      "id": "1b35eb14",
-      "num": 375,
-      "title": "NEOCLASICA",
-      "cover": "1b35eb14.Immagine.190638.jpg",
-      "deck": null,
-      "continent": "Europa",
-      "country": "Spagna",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "BARAJA",
-      "usState": "",
-      "trivia": null
-    },
-    {
       "id": "b8f708e9",
       "num": 849,
       "title": "NESSIE SCOTLAND",
@@ -13798,6 +13798,20 @@
       "trivia": null
     },
     {
+      "id": "24210008",
+      "num": 328,
+      "title": "POSTAL MARKET",
+      "cover": "24210008.Copertina.185535.jpg",
+      "deck": "24210008.Mazzo.185535.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "az3",
+      "category": "Pubblicità e Aziende",
+      "type": "CANASTA",
+      "usState": "",
+      "trivia": null
+    },
+    {
       "id": "1a53e173",
       "num": 147,
       "title": "POSTAL MARKET",
@@ -13906,20 +13920,6 @@
       "categoryCode": "az3",
       "category": "Pubblicità e Aziende",
       "type": "POKER",
-      "usState": "",
-      "trivia": null
-    },
-    {
-      "id": "5ca1a2f5",
-      "num": 323,
-      "title": "PROVINCE BASCHE",
-      "cover": "5ca1a2f5.Immagine.190741.jpg",
-      "deck": null,
-      "continent": "Europa",
-      "country": "Spagna",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "BARAJA DAL NEGRO",
       "usState": "",
       "trivia": null
     },
@@ -16634,20 +16634,6 @@
       "trivia": null
     },
     {
-      "id": "0ad270cf",
-      "num": 906,
-      "title": "TRADICION ROYAL",
-      "cover": "0ad270cf.Immagine.190930.jpg",
-      "deck": null,
-      "continent": "Europa",
-      "country": "Spagna",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "BARAJA",
-      "usState": "",
-      "trivia": null
-    },
-    {
       "id": "a833b0e1",
       "num": 972,
       "title": "TRASFORMAZIONE",
@@ -17036,6 +17022,20 @@
       "categoryCode": "7496aab6",
       "category": "Sport",
       "type": "CELEBRATIVE DEL COLLEGE DI BOB",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "41c4978c",
+      "num": 326,
+      "title": "US OPEN",
+      "cover": "41c4978c.Copertina.185653.jpg",
+      "deck": "41c4978c.Mazzo.185653.jpg",
+      "continent": "Americhe",
+      "country": "Stati Uniti d'America",
+      "categoryCode": "7496aab6",
+      "category": "Sport",
+      "type": "POKER",
       "usState": "",
       "trivia": null
     },
