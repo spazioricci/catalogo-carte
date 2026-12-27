@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T09:54:03.598Z",
-  "count": 1266,
+  "generatedAt": "2026-12-27T09:53:54.948Z",
+  "count": 1269,
   "categories": {
     "az3": "Pubblicità e Aziende",
     "994a3300": "Turismo e Paesaggi",
@@ -762,6 +762,20 @@
       "title": "AMERICAN AIRLINES",
       "cover": "aa2da4a7.Immagine.224115.jpg",
       "deck": "aa2da4a7.Mazzo.140631.jpg",
+      "continent": "Americhe",
+      "country": "Stati Uniti d'America",
+      "categoryCode": "7fd4fd31",
+      "category": "Aviazione e Trasporti",
+      "type": "POKER",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "e4628453",
+      "num": 955,
+      "title": "AMERICAN AIRLINES",
+      "cover": "e4628453.Copertina.202013.jpg",
+      "deck": "e4628453.Mazzo.202013.jpg",
       "continent": "Americhe",
       "country": "Stati Uniti d'America",
       "categoryCode": "7fd4fd31",
@@ -2093,7 +2107,7 @@
     {
       "id": "5ca1a2f5",
       "num": 323,
-      "title": "BOCUM CALCIO",
+      "title": "BOCHUM CALCIO",
       "cover": "5ca1a2f5.Copertina.190019.jpg",
       "deck": null,
       "continent": "Europa",
@@ -3122,20 +3136,6 @@
       "categoryCode": "7fd4fd31",
       "category": "Aviazione e Trasporti",
       "type": "POKER ROSSE",
-      "usState": "",
-      "trivia": null
-    },
-    {
-      "id": "cfeaf51e",
-      "num": 313,
-      "title": "CAVALIERI",
-      "cover": "cfeaf51e.Immagine.175109.jpg",
-      "deck": null,
-      "continent": "Europa",
-      "country": "Ungheria",
-      "categoryCode": "4ef8cdb4",
-      "category": "Carte Tradizionali (Naipes)",
-      "type": "BELOTE",
       "usState": "",
       "trivia": null
     },
@@ -7015,6 +7015,20 @@
       "trivia": null
     },
     {
+      "id": "8da80ab6",
+      "num": 1076,
+      "title": "HARRY POTTER",
+      "cover": "8da80ab6.Copertina.201714.jpg",
+      "deck": "8da80ab6.Mazzo.201714.jpg",
+      "continent": "Europa",
+      "country": "Regno Unito",
+      "categoryCode": "b6152b31",
+      "category": "Arte e Cultura",
+      "type": "POKER",
+      "usState": "",
+      "trivia": null
+    },
+    {
       "id": "8ac1baa5",
       "num": 169,
       "title": "HAWAII",
@@ -8720,6 +8734,20 @@
       "trivia": null
     },
     {
+      "id": "cfeaf51e",
+      "num": 313,
+      "title": "LAPLAND",
+      "cover": "cfeaf51e.Copertina.173511.jpg",
+      "deck": "cfeaf51e.Mazzo.173511.jpg",
+      "continent": "Europa",
+      "country": "Finlandia",
+      "categoryCode": "az1",
+      "category": "Città",
+      "type": "POKER",
+      "usState": "",
+      "trivia": null
+    },
+    {
       "id": "238c4885",
       "num": 811,
       "title": "LAS MENINAS PICASSO",
@@ -9818,6 +9846,20 @@
           "Lucky Luke è uno dei fumetti europei più longevi e amati, creato dal fumettista belga Morris. La sua popolarità ha portato alla produzione di un'ampia gamma di merchandising, inclusi numerosi mazzi di carte da gioco a tema, rendendoli oggetti da collezione ricercati dai fan."
         ]
       }
+    },
+    {
+      "id": "3b77c737",
+      "num": 1270,
+      "title": "LUPIN 3RD",
+      "cover": "3b77c737.Copertina.202617.jpg",
+      "deck": "3b77c737.Mazzo.202617.jpg",
+      "continent": "Asia",
+      "country": "Giappone",
+      "categoryCode": "1227f527",
+      "category": "Fumetti e Cartoon",
+      "type": "POKER",
+      "usState": "",
+      "trivia": null
     },
     {
       "id": "6e2b5db1",
@@ -12786,6 +12828,20 @@
       "trivia": null
     },
     {
+      "id": "dc392836",
+      "num": 718,
+      "title": "OLIO DANTE",
+      "cover": "dc392836.Copertina.194500.jpg",
+      "deck": "dc392836.Mazzo.194500.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "b6152b31",
+      "category": "Arte e Cultura",
+      "type": "RAMINO",
+      "usState": "",
+      "trivia": null
+    },
+    {
       "id": "1b7e6325",
       "num": 830,
       "title": "OLYMPIC 2000",
@@ -15608,20 +15664,6 @@
       "country": "Argentina",
       "categoryCode": "7496aab6",
       "category": "Sport",
-      "type": "POKER",
-      "usState": "",
-      "trivia": null
-    },
-    {
-      "id": "dc392836",
-      "num": 718,
-      "title": "STAR WARS",
-      "cover": "dc392836.Immagine.180924.jpg",
-      "deck": "dc392836.Mazzo.223408.jpg",
-      "continent": "Americhe",
-      "country": "Stati Uniti d'America",
-      "categoryCode": "b6152b31",
-      "category": "Arte e Cultura",
       "type": "POKER",
       "usState": "",
       "trivia": null
