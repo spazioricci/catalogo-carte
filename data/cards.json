@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T09:53:54.948Z",
-  "count": 1269,
+  "generatedAt": "2026-12-28T10:57:02.459Z",
+  "count": 1277,
   "categories": {
     "az3": "Pubblicità e Aziende",
     "994a3300": "Turismo e Paesaggi",
@@ -2549,6 +2549,20 @@
       "categoryCode": "az1",
       "category": "Città",
       "type": "BARAJA",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "b80d9107",
+      "num": 1273,
+      "title": "BURRACO DELLA MODA AMARO CAMATTI",
+      "cover": "b80d9107.Copertina.135947.jpg",
+      "deck": "b80d9107.Mazzo.135947.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "az3",
+      "category": "Pubblicità e Aziende",
+      "type": "BURRACO",
       "usState": "",
       "trivia": null
     },
@@ -7969,6 +7983,20 @@
       "trivia": null
     },
     {
+      "id": "13079ad9",
+      "num": 1275,
+      "title": "JANE AUSTEN",
+      "cover": "13079ad9.Copertina.140343.jpg",
+      "deck": "13079ad9.Mazzo.140343.jpg",
+      "continent": "Europa",
+      "country": "Regno Unito",
+      "categoryCode": "b6152b31",
+      "category": "Arte e Cultura",
+      "type": "",
+      "usState": "",
+      "trivia": null
+    },
+    {
       "id": "18238a01",
       "num": 1020,
       "title": "JASPER",
@@ -11317,6 +11345,20 @@
       "trivia": null
     },
     {
+      "id": "1d4f172a",
+      "num": 1271,
+      "title": "MONGE",
+      "cover": "1d4f172a.Copertina.135619.jpg",
+      "deck": "1d4f172a.Mazzo.135619.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "az3",
+      "category": "Pubblicità e Aziende",
+      "type": "RAMINO",
+      "usState": "",
+      "trivia": null
+    },
+    {
       "id": "b417fd73",
       "num": 68,
       "title": "MONTREAL",
@@ -13225,6 +13267,20 @@
       "categoryCode": "az3",
       "category": "Pubblicità e Aziende",
       "type": "RAMINO MODIANO",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "331bc8a2",
+      "num": 1274,
+      "title": "PATRIZIA PEPE",
+      "cover": "331bc8a2.Copertina.140202.jpg",
+      "deck": "331bc8a2.Mazzo.140202.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "az3",
+      "category": "Pubblicità e Aziende",
+      "type": "RAMINO",
       "usState": "",
       "trivia": null
     },
@@ -15170,6 +15226,20 @@
       "trivia": null
     },
     {
+      "id": "3e91f6c5",
+      "num": 1272,
+      "title": "SHARM EL SHIKH",
+      "cover": "3e91f6c5.Copertina.135819.jpg",
+      "deck": "3e91f6c5.Mazzo.135819.jpg",
+      "continent": "Africa",
+      "country": "Egitto",
+      "categoryCode": "az1",
+      "category": "Città",
+      "type": "POKER",
+      "usState": "",
+      "trivia": null
+    },
+    {
       "id": "03d67549",
       "num": 965,
       "title": "SIERRA NEVADA",
@@ -15819,6 +15889,48 @@
       "categoryCode": "994a3300",
       "category": "Turismo e Paesaggi",
       "type": "POKER",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "fad8b8fe",
+      "num": 1276,
+      "title": "SUPER MARIO",
+      "cover": "fad8b8fe.Copertina.140609.jpg",
+      "deck": "fad8b8fe.Mazzo.140609.jpg",
+      "continent": "Asia",
+      "country": "Giappone",
+      "categoryCode": "1227f527",
+      "category": "Fumetti e Cartoon",
+      "type": "POKER NINTENDO",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "8bb5fe6d",
+      "num": 1277,
+      "title": "SUPER MARIO",
+      "cover": "8bb5fe6d.Copertina.140816.jpg",
+      "deck": "8bb5fe6d.Mazzo.140816.jpg",
+      "continent": "Asia",
+      "country": "Giappone",
+      "categoryCode": "1227f527",
+      "category": "Fumetti e Cartoon",
+      "type": "POKER NINTENDO",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "d9e9f5f1",
+      "num": 1278,
+      "title": "SUPER MARIO",
+      "cover": "d9e9f5f1.Copertina.140954.jpg",
+      "deck": "d9e9f5f1.Mazzo.140954.jpg",
+      "continent": "Asia",
+      "country": "Giappone",
+      "categoryCode": "1227f527",
+      "category": "Fumetti e Cartoon",
+      "type": "POKER NINTENDO",
       "usState": "",
       "trivia": null
     },
