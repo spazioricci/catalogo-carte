@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T10:57:02.459Z",
-  "count": 1277,
+  "generatedAt": "2026-12-30T10:23:41.353Z",
+  "count": 1278,
   "categories": {
     "az3": "Pubblicità e Aziende",
     "994a3300": "Turismo e Paesaggi",
@@ -8963,6 +8963,20 @@
       "categoryCode": "1227f527",
       "category": "Fumetti e Cartoon",
       "type": "Carte disegnate da Fabio Celoni",
+      "usState": "",
+      "trivia": null
+    },
+    {
+      "id": "a8545027",
+      "num": 1279,
+      "title": "LE CARTE D'AUTORE PK",
+      "cover": "a8545027.Copertina.164352.jpg",
+      "deck": "a8545027.Mazzo.164352.jpg",
+      "continent": "Europa",
+      "country": "Italia",
+      "categoryCode": "1227f527",
+      "category": "Fumetti e Cartoon",
+      "type": "Poker Rosse e blu disegni Claudio Sciarrone",
       "usState": "",
       "trivia": null
     },
